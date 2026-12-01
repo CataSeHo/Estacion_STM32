@@ -143,3 +143,16 @@ del potenciómetro para ADC o el puente desde PA1 para FFT.
 La captura final usa 512 muestras a 1000 Hz. Los picos observados
 fueron 50,78 y 99,61 Hz al configurar 50 y 100 Hz al 50 %.
 El informe conserva el esquema y los resultados del montaje.
+
+## Abrir el proyecto incluido
+
+La carpeta `EstacionSTM32/` contiene el proyecto exportado de STM32CubeIDE,
+incluidos el archivo `EstacionSTM32.ioc` y los directorios Core, Drivers,
+Middlewares y USB_DEVICE.
+
+En CubeIDE selecciona **File → Import → General → Existing Projects into
+Workspace**. Selecciona la carpeta `EstacionSTM32` y pulsa **Finish**.
+Selecciona el proyecto y ejecuta **Project → Build Project**. Las instrucciones
+anteriores sirven para regenerar o actualizar el proyecto si lo necesitas.
+
+El informe técnico y el guion de grabación están en la raíz del repositorio.
